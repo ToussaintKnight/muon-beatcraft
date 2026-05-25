@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+.godot/
+import/
+
+# Temp
+*.log
+*.tmp
